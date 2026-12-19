@@ -1,6 +1,11 @@
 # SACHIN — Particle Identity Portfolio
 **Live:** [sachintripathi229-portfolio.vercel.app](https://sachintripathi229-portfolio.vercel.app)
 
+## 📫 Connect with me
+- LinkedIn: [sachin-tripathi](https://www.linkedin.com/in/sachin-tripathi-485884366)
+- Email: sachintripathi229@gmail.com
+- Codeforces: [championofsrm](https://codeforces.com/profile/championofsrm)
+
 ![Preview](public/og.png)
 
 A cinematic one-page portfolio for Sachin Tripathi. Thousands of GPU particles assemble into a portrait sampled from a real photograph. As you scroll, the portrait dissolves and the particles re-form into the name **SACHIN**.
